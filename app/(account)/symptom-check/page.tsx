@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { SymptomChecker } from "./symptom-check";
+import { SymptomChecker } from "./symptom-checker";
 
 export const metadata: Metadata = {
   title: "Symptom Checker",
